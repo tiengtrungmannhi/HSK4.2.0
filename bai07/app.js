@@ -221,9 +221,7 @@ const R = {
       <div class="shopwin"><div class="awning"></div><div class="sign"><small>${c.small}</small><h1>${c.title}</h1><p class="py">${c.py}</p><p>${c.vi}</p></div>
         <button class="big" id="go">${I(c.icon || "film", 30)} ${c.btn}</button></div>
       <div class="coverside">${c.imgs.map((x, i) => `<img class="ph${i === 2 ? " wide" : ""}" src="${pic(x)}" alt="">`).join("")}</div>
-      ${gau("chao", "covergau")}
-      <div class="join"><p class="bubble">Tham gia <b>nhóm học tiếng Trung miễn phí</b> để được học bài, làm bài tập và được cô giáo giải đáp các câu hỏi</p>
-        <figure><img src="../shared/img/qr-zalo.png" alt="Mã QR nhóm Zalo"><figcaption>Quét bằng Zalo</figcaption></figure></div></div>`;
+      ${gau("chao", "covergau")}</div>`;
     $("#go").onclick = () => { sfx("door"); go(1); };
   },
   goals() {
